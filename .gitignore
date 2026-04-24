@@ -1,0 +1,22 @@
+# Virtual environment
+skincancer/
+
+# Model checkpoints — keep only final B2
+skin_cancer_efficientnet_b0*.pth
+skin_cancer_efficientnet_b2_ft_best.pth
+skin_cancer_efficientnet_b2_head_best.pth
+skin_cancer_mobilenetv2*.pth
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Claude session
+.claude/
+
+# Augmentation sentinel
+train/_aug_done.flag
